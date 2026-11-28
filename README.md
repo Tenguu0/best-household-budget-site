@@ -1,7 +1,8 @@
 # Rivera Budget — Household Budget Site
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![make.fun entry](https://img.shields.io/badge/make.fun-entry-green)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![make.fun](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![make.fun rank](https://make.fun/badge/best-household-budget-site-20261126-1457/Tenguu0/best-household-budget-site/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![make.fun reward](https://make.fun/badge/best-household-budget-site-20261126-1457/Tenguu0/best-household-budget-site/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
 [![license: MIT](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
 
 A complete, working household budget site for the Rivera family of four — Maya & Daniel, two kids — built for the [make.fun bounty "Make the best household budget site"](https://make.fun/bounty/best-household-budget-site-20261126-1457). It runs entirely from static files, offline, on desktop and phone. No network requests, no build step, no framework.
